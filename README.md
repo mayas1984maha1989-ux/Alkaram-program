@@ -1,2 +1,3 @@
 # Alkaram-program
 محاسبة
+.
